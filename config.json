@@ -1,0 +1,16 @@
+{
+  "url_column": "profile_url",
+  "fields": {
+    "location": "#content-main .chef-preview .chef-preview__header .chef-preview__place, #content-main .chef-profile__breadcrumbs a:nth-of-type(2)",
+    "about_text": "#content-main .chef-preview .chef-preview__info > p:first-of-type",
+    "email_from_page": "#content-main .chef-preview a[href^='mailto:']",
+    "phone": "#content-main .chef-preview a[href^='tel:']",
+    "instagram": "#content-main .chef-preview a[href*='instagram.com']"
+  },
+  "fallbacks": {
+    "try_jsonld_email": true,
+    "try_meta_description": true
+  },
+  "concurrency": 1,
+  "delay_seconds": 0.8
+}
